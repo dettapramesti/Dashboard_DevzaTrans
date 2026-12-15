@@ -11,7 +11,7 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
-# 2. Custom CSS Full Dark Mode Sky Blue
+# 2. Custom CSS Full Dark Mode Go Green
 st.markdown("""
 <style>
 .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
@@ -33,13 +33,13 @@ div[data-testid="stRadio"] label p,
 div[data-testid="stSelectbox"] label p,
 div[data-testid="stNumberInput"] label p,
 div[data-testid="stMultiSelect"] label p {
-    color: #027cb8 !important;
+    color: #ecfdf5 !important;
 }
 div[data-baseweb="select"] > div,
 div[data-baseweb="input"] > div {
     background-color: #0d2118 !important;
-    color: #027cb8 !important;
-    border-color: #027cb8!important;
+    color: #ecfdf5 !important;
+    border-color: #16a34a !important;
 }
 input {
     color: #ecfdf5 !important;
@@ -113,13 +113,13 @@ button[kind="secondary"] {
     font-weight: 700 !important;
 }
 .stTabs [aria-selected="true"] {
-    background-color: #027cb8 !important;
+    background-color: #16a34a !important;
 }
 .stTabs [aria-selected="true"] p {
     color: #ffffff !important;
 }
 div[data-testid="stVerticalBlockBorderWrapper"] {
-    background-color: #027cb8 !important;
+    background-color: #0d2118 !important;
     border: 1px solid #166534 !important;
     border-left: 5px solid #22c55e !important;
     border-radius: 12px !important;
@@ -230,7 +230,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 <div class="hero-banner">
     <div class="hero-badge">🚌 Proyek Akhir Dasar-Dasar Pemrograman • Akuntansi Manajerial Polines (AM-3D)</div>
     <h1 class="hero-title">Dashboard Profitabilitas Armada <span>Devza Trans</span></h1>
-    <div class="hero-tagline">Periode Maret–Oktober 2026 • Big Bus (50 Kursi) & Medium Bus (33 Kursi)</div>
+    <div class="hero-tagline">Periode Maret–September 2026 • Big Bus (50 Kursi) & Medium Bus (33 Kursi)</div>
     <p class="hero-desc">Analisis profitabilitas per unit bus, tipe bus, musim ramai/sepi, serta dampak biaya perawatan berbasis <b>data_transaksi.csv</b> dan <b>buku_kas.csv</b> (Jl. Prof. Soedarto No. 9, Sumurboto, Tembalang, Semarang).</p>
 </div>
 """, unsafe_allow_html=True)
@@ -452,7 +452,7 @@ with tab1:
 # TAB 2: JAWABAN MANAJERIAL, VALIDASI & SIMULASI
 # ==============================================================================
 with tab2:
-    st.subheader("🎯 Jawaban Pertanyaan Manajerial (Maret–Oktober 2026)")
+    st.subheader("🎯 Jawaban Pertanyaan Manajerial (Maret–September 2026)")
     st.markdown("""
     <div class="insight-box">
         <b>1. Bus paling efisien:</b> <b>Bus Bilal</b> mencatat laba kotor per trip tertinggi (<b>Rp2.467.278</b>) dan margin tertinggi (<b>56,1%</b>), diikuti Bus Angling Dharmo (Rp2.223.417; 56,0%) dan Bus Medium (Rp1.494.373; 54,5%).<br>
