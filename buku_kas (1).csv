@@ -1,0 +1,315 @@
+﻿tanggal;jenis;keterangan;bus;nilai;kategori_biaya
+2026-03-31;masuk;Total pendapatan Maret;Bus Bilal;46500000;pendapatan
+2026-03-31;keluar;Total solar Maret;Bus Bilal;12760000;solar
+2026-03-31;keluar;Total gaji kru Maret;Bus Bilal;7500000;gaji kru
+2026-03-09;keluar;B/P ban impect dan sambung pipat gantungan;Bus Bilal;240000;perawatan
+2026-03-11;keluar;Impect, kontrol ban, semprot filter dan radiator;Bus Bilal;90000;perawatan
+2026-03-11;keluar;Baut roda depan;Bus Bilal;110000;perawatan
+2026-03-11;keluar;Baut roda depan dan bolep engkel;Bus Bilal;118000;perawatan
+2026-03-13;keluar;B/P ban 4 dan impect 4;Bus Bilal;200000;perawatan
+2026-03-13;keluar;Baut roda;Bus Bilal;55000;perawatan
+2026-03-14;keluar;Las baut;Bus Bilal;80000;perawatan
+2026-03-14;keluar;Power benang gigi;Bus Bilal;280000;perawatan
+2026-03-14;keluar;1 pcs DPF  7860 dan 2 pcs 5360 RPF;Bus Bilal;526000;perawatan
+2026-03-25;keluar;Karet chamber rem ;Bus Bilal;220000;perawatan
+2026-03-27;keluar;B/P ban, impect, filter kontrol ban ;Bus Bilal;35000;perawatan
+2026-03-27;keluar;Baut roda depan ;Bus Bilal;70000;perawatan
+2026-03-29;keluar;Baut roda dan tambal ban dan impact ;Bus Bilal;260000;perawatan
+2026-03-31;keluar;Baut roda dan tambal ban dan impact ;Bus Bilal;260000;perawatan
+2026-03-31;keluar;WIFI ;Bus Bilal;100000;perawatan
+2026-03-31;keluar;Dinamo ampere ;Bus Bilal;1650000;perawatan
+2026-03-31;keluar;Solar dan impact ;Bus Bilal;100000;perawatan
+2026-03-31;keluar;Ngelas dan ngojek ;Bus Bilal;120000;perawatan
+2026-03-31;keluar;Stiker bis medium ;Bus Bilal;650000;perawatan
+2026-03-31;keluar;Buka baut roda ;Bus Bilal;250000;perawatan
+2026-03-31;keluar;Sopir kasbon ;Bus Bilal;500000;gaji kru
+2026-03-31;masuk;Total pendapatan Maret;Bus Angling Dharmo;22000000;pendapatan
+2026-03-31;keluar;Total solar Maret;Bus Angling Dharmo;6850000;solar
+2026-03-31;keluar;Total gaji kru Maret;Bus Angling Dharmo;4000000;gaji kru
+2026-03-31;keluar;Dandan Per ;Bus Angling Dharmo;3000000;perawatan
+2026-03-31;keluar;Ganti ban baut roda dan filter solar ;Bus Angling Dharmo;600000;perawatan
+2026-03-31;keluar;Trip JKT meliputi dishub UM kru dan parkir ;Bus Angling Dharmo;1100000;biaya trip
+2026-03-31;keluar;Ganti ban  dan impect ;Bus Angling Dharmo;140000;perawatan
+2026-03-31;keluar;Vanbelt ;Bus Angling Dharmo;700000;perawatan
+2026-03-31;keluar;Ban ;Bus Angling Dharmo;3000000;perawatan
+2026-03-31;keluar;WIFI ;Bus Angling Dharmo;100000;perawatan
+2026-03-31;masuk;Total pendapatan Maret;Bus Medium;17300000;pendapatan
+2026-03-31;keluar;Total solar Maret;Bus Medium;3950000;solar
+2026-03-31;keluar;Total gaji kru Maret;Bus Medium;4450000;gaji kru
+2026-03-06;keluar;Pasang peredam, service, las;Bus Medium;600000;perawatan
+2026-03-06;keluar;Saklar on off on, klakson otomatis, nepel, kabel dan jasa;Bus Medium;185000;perawatan
+2026-03-13;keluar;Duplikat kunci;Bus Medium;50000;perawatan
+2026-03-13;keluar;Las pintu dan servis klakson;Bus Medium;45000;perawatan
+2026-03-14;keluar;B/P anting, B/P therot, pasang karet susu;Bus Medium;820000;perawatan
+2026-03-14;keluar;Cek mesin PT Matahari Berlian Motor;Bus Medium;244000;perawatan
+2026-03-14;keluar;F/ fuel;Bus Medium;64000;perawatan
+2026-03-25;keluar;Pompa solar bospom Denso;Bus Medium;60000;perawatan
+2026-03-31;keluar;Wiper dan stiker bis medium;Bus Medium;600000;perawatan
+2026-03-31;keluar;Pompa solar bospom Denso;Bus Medium;60000;perawatan
+2026-03-31;keluar;Kontrakan garasi;-;2250000;biaya umum
+2026-03-31;keluar;Listrik;-;100000;biaya umum
+2026-03-31;keluar;Santunan yatim;-;500000;non operasional
+2026-03-31;keluar;Pengelolaan;-;4629000;biaya umum
+2026-04-30;masuk ;Total pendapatan April;Bus Bilal;50900000;pendapatan
+2026-04-30;keluar;Total solar April;Bus Bilal;12990000;solar
+2026-04-30;keluar;Total gaji kru April;Bus Bilal;8200000;gaji kru
+2026-04-01;keluar;Impact roda;Bus Bilal;20000;perawatan
+2026-04-05;keluar;Ongkos B/P ban tubles;Bus Bilal;50000;perawatan
+2026-04-06;keluar;Las bagasi full + glogor depan belakang kanan;Bus Bilal;1750000;perawatan
+2026-04-14;keluar;Servis B/P value suspensi, B/P laker roda, baut roda;Bus Bilal;600000;perawatan
+2026-04-14;keluar;Biaya onderdil baut baut;Bus Bilal;650000;perawatan
+2026-04-14;keluar;Wifi;Bus Bilal;100000;perawatan
+2026-04-15;keluar;Selang dan biaya shuttle ;Bus Bilal;400000;perawatan
+2026-04-30;masuk ;Total pendapatan April;Bus Angling Dharmo;31500000;pendapatan
+2026-04-30;keluar;Total solar April;Bus Angling Dharmo;7630000;solar
+2026-04-30;keluar;Total gaji kru April;Bus Angling Dharmo;5600000;gaji kru
+2026-04-17;keluar;Servis B/P kampas kopling, ganti kampas dan deklaker,dll;Bus Angling Dharmo;750000;perawatan
+2026-04-24;keluar;B/P per depan kanan kiri, memperbaiki per, las tatakan wildop;Bus Angling Dharmo;940000;perawatan
+2026-04-29;keluar;Ban bus;Bus Angling Dharmo;3000000;perawatan
+2026-04-29;keluar;Jasa las knalpot, prostep bis;Bus Angling Dharmo;400000;perawatan
+2026-04-29;keluar;Wifi;Bus Angling Dharmo;100000;perawatan
+2026-04-29;keluar;Stnk & kir;Bus Angling Dharmo;2000000;perawatan
+2026-04-29;keluar;Kampas kopling;Bus Angling Dharmo;2300000;perawatan
+2026-04-29;keluar;Tambal ban, impek, dll;Bus Angling Dharmo;130000;perawatan
+2026-04-29;keluar;Besi siku;Bus Angling Dharmo;40000;perawatan
+2026-04-30;masuk ;Total pendapatan April;Bus Medium;26800000;pendapatan
+2026-04-30;keluar;Total solar April;Bus Medium;6442000;solar
+2026-04-30;keluar;Total gaji kru April;Bus Medium;6150000;gaji kru
+2026-04-30;keluar;Biaya beli onderdil, baut 7;Bus Medium;650000;perawatan
+2026-04-30;keluar;Servis ac ;Bus Medium;1100000;perawatan
+2026-04-30;keluar;Servis cek rem ;Bus Medium;400000;perawatan
+2026-04-30;keluar;Servis rem dan ganti vanbelt;Bus Medium;100000;perawatan
+2026-04-30;keluar;Jasa las agus;Bus Medium;400000;perawatan
+2026-04-30;keluar;Wifi;Bus Medium;100000;perawatan
+2026-04-30;keluar;Beli kimpen;Bus Medium;460000;perawatan
+2026-04-30;keluar;Ongkos B/P tromol baut;Bus Medium;250000;perawatan
+2026-04-30;keluar;2 pcs master rem canter belakang;Bus Medium;460000;perawatan
+2026-04-30;keluar;Las lantai pintu depan kanan, las pintu bagasi samping;Bus Medium;400000;perawatan
+2026-04-30;keluar;Setor bayar kru;Bus Medium;500000;perawatan
+2026-04-30;keluar;Filter solar;Bus Medium;50000;perawatan
+2026-04-30;keluar;Kontrakan garasi 3 armada;-;2250000;biaya umum
+2026-04-30;keluar;Pulsa listrik garasi;-;200000;biaya umum
+2026-04-30;keluar;Sampah/kebersihan garasi;-;250000;biaya umum
+2026-04-30;keluar;Santunan yatim;-;500000;non operasional
+2026-04-30;keluar;Fee pengelolaan;-;6208000;biaya umum
+2026-04-30;keluar;Thr bulan lalu;-;1500000;biaya umum
+2026-04-30;keluar;Transfer pimpinan;-;10000000;biaya umum
+2026-05-31;masuk;Total pendapatan Mei;Bus Angling Dharmo;65400000;pendapatan
+2026-05-31;keluar;Total solar Mei;Bus Angling Dharmo;15505000;solar
+2026-05-31;keluar;Total gaji kru Mei;Bus Angling Dharmo;11800000;gaji kru
+2026-05-31;keluar;Ban bus;Bus Angling Dharmo;3000000;perawatan
+2026-05-31;keluar;Perbaikan dinamo;Bus Angling Dharmo;1350000;perawatan
+2026-05-31;keluar;Perbaikan per;Bus Angling Dharmo;3095000;perawatan
+2026-05-31;keluar;Pembelian spare part all unit;Bus Angling Dharmo;1815000;perawatan
+2026-05-31;keluar;Air Accu;Bus Angling Dharmo;48000;perawatan
+2026-05-31;keluar;B/P per belakang, 2 per belakang, 2 basing per belakang, dan karet stabil user depan atau belakang, jasa, dan lain-lain;Bus Angling Dharmo;1410000;perawatan
+2026-05-31;keluar;Baut baja 2 pcs;Bus Angling Dharmo;34000;perawatan
+2026-05-31;keluar;Wifi kuota bigbus;Bus Angling Dharmo;100000;perawatan
+2026-05-31;masuk;Total pendapatan Mei;Bus Bilal;64000000;pendapatan
+2026-05-31;keluar;Total solar Mei;Bus Bilal;14560000;solar
+2026-05-31;keluar;Total gaji kru Mei;Bus Bilal;11200000;gaji kru
+2026-05-06;keluar;6 pcs karet ding-dong rabel, 2 karet ding-dong ori, jasa, dan lain-lain;Bus Bilal;4350000;perawatan
+2026-05-15;keluar;Baut roda FR Hino RX, F/S up Hino Sakura;Bus Bilal;125000;perawatan
+2026-05-17;keluar;2 set B/P ganda depan, 1 rubber bussing, 3 rubber bussing, dan lain-lain;Bus Bilal;3130000;perawatan
+2026-05-21;keluar;2 tiered 8-8 R/LH, 1F/F HINO;Bus Bilal;195000;perawatan
+2026-05-28;keluar;Baut roda FR lohan RH Zuyala;Bus Bilal;45000;perawatan
+2026-05-28;keluar;Spare part dinamo;Bus Bilal;660000;perawatan
+2026-05-28;keluar;Wifi;Bus Bilal;100000;perawatan
+2026-05-31;masuk;Total pendapatan Mei;Bus Medium;47200000;pendapatan
+2026-05-31;keluar;Total solar Mei;Bus Medium;10320000;solar
+2026-05-31;keluar;Total gaji kru Mei;Bus Medium;11000000;gaji kru
+2026-05-01;keluar;4 pcs baut roda;Bus Medium;240000;perawatan
+2026-05-01;keluar;Baut roda lohan F RH;Bus Medium;45000;perawatan
+2026-05-01;keluar;2 Hex 12 × 40 + mur;Bus Medium;10000;perawatan
+2026-05-04;keluar;2 F/S, 2 selang, dan lain-lain;Bus Medium;155000;perawatan
+2026-05-05;keluar;Perbaikan knalpot + ganti pipa belakang;Bus Medium;450000;perawatan
+2026-01-06;keluar;2 filter dan kontrol ban;Bus Medium;35000;perawatan
+2026-05-31;keluar;Lem fox dan gregaji besi;Bus Medium;40000;perawatan
+2026-05-31;keluar;1 per no 01 dan ongkos B/P per-depan kiri;Bus Medium;680000;perawatan
+2026-05-08;keluar;PKP disk, ropung, dindal, mata roping ;Bus Medium;49000;perawatan
+2026-05-08;keluar;Las;Bus Medium;25000;perawatan
+2026-05-11;keluar;1 laker 32310, 2 stemvert, 1 sil roda;Bus Medium;560000;perawatan
+2026-05-31;keluar;2 ban medium, impect, dan lain-lain;Bus Medium;3550000;perawatan
+2026-05-31;keluar;Wifi;Bus Medium;100000;perawatan
+2026-06-30;masuk;Total pendapatan Juni;Bus Angling Dharmo;57700000;pendapatan
+2026-06-30;keluar;Total solar Juni;Bus Angling Dharmo;13737000;solar
+2026-06-30;keluar;Total gaji kru Juni;Bus Angling Dharmo;10650000;gaji kru
+2026-06-01;keluar;Dinamo;Bus Angling Dharmo;1350000;perawatan
+2026-06-30;keluar;2 kg plat tembaga;Bus Angling Dharmo;51000;perawatan
+2026-06-30;keluar;Bongkar per, per, baut per;Bus Angling Dharmo;625000;perawatan
+2026-06-30;keluar;17 m kabel, amplas;Bus Angling Dharmo;344000;perawatan
+2026-06-30;keluar;Oli, filter oli, filter solar;Bus Angling Dharmo;1350000;perawatan
+2026-06-30;keluar;Tambal ban tubles;Bus Angling Dharmo;100000;perawatan
+2026-06-30;keluar;1/2 Black DOFF, 1/4 white, 115 tiner;Bus Angling Dharmo;168000;perawatan
+2026-06-30;keluar;Orbit WIFI;Bus Angling Dharmo;100000;perawatan
+2026-06-30;keluar;Selang cacing;Bus Angling Dharmo;1500000;perawatan
+2026-06-30;masuk;Total pendapatan Juni;Bus Bilal;68200000;pendapatan
+2026-06-30;keluar;Total solar Juni;Bus Bilal;17925000;solar
+2026-06-30;keluar;Total gaji kru Juni;Bus Bilal;11050000;gaji kru
+2026-06-30;keluar;Orbit WIFI;Bus Bilal;100000;perawatan
+2026-06-30;keluar;Nyeteli mesin ;Bus Bilal;600000;perawatan
+2026-06-30;masuk;Total pendapatan Juni;Bus Medium;38600000;pendapatan
+2026-06-30;keluar;Total solar Juni;Bus Medium;8120000;solar
+2026-06-30;keluar;Total gaji kru Juni;Bus Medium;8700000;gaji kru
+2026-06-11;keluar;Bongkar pasang ban;Bus Medium;40000;perawatan
+2026-06-12;keluar;1 pcs sil roda depan, 1 laker 32313, 1 pcs stempet;Bus Medium;800000;perawatan
+2026-06-12;keluar;2 stempet, 1 sil roda belakang;Bus Medium;195000;perawatan
+2026-06-30;keluar;1 minyak singer;Bus Medium;12000;perawatan
+2026-06-17;keluar;2 amplas, dll;Bus Medium;30000;perawatan
+2026-06-17;keluar;2 whell bot canter;Bus Medium;10000;perawatan
+2026-06-30;keluar;Uang makan lembur kru garap bus medium;Bus Medium;110000;perawatan
+2026-06-23;keluar;1 laker 30212, 1 laker 30214;Bus Medium;625000;perawatan
+2026-06-23;keluar;Vaslin giga;Bus Medium;335000;perawatan
+2026-06-29;keluar;Oli mesran B;Bus Medium;59000;perawatan
+2026-06-30;keluar;1 Filter solar atas canter sakura;Bus Medium;42000;perawatan
+2026-06-30;keluar;Dandan per;Bus Medium;1390000;perawatan
+2026-06-30;keluar;Dinamo;Bus Medium;250000;perawatan
+2026-06-30;keluar;Orbit WIFI;Bus Medium;100000;perawatan
+2026-06-30;keluar;Laker dan jasa dandan;Bus Medium;770000;perawatan
+2026-06-30;keluar;Dandan rem;Bus Medium;550000;perawatan
+2026-06-30;keluar;Kontrakan garasi 3 armada;-;2250000;biaya umum
+2026-06-30;keluar;Pulsa listrik garasi;-;150000;biaya umum
+2026-06-30;keluar;Uang sampah / kebersihan;-;250000;biaya umum
+2026-06-30;keluar;Santunan yatim;-;500000;non operasional
+2026-06-30;keluar;Fee pengelolaan;-;9430000;biaya umum
+2026-06-30;keluar;TF Mas Agus Devza;-;20000000;biaya umum
+2026-06-30;keluar;Nyicil oli shell drum;-;3500000;biaya umum
+2026-06-30;keluar;Belanja onderdil all unit ;-;3560000;biaya umum
+2026-06-30;keluar;DP dandan audio & lampu all unit;-;1250000;biaya umum
+2026-06-30;keluar;Pelunasan audio;-;2500000;biaya umum
+2026-07-31;masuk;Total Pendapatan Juli;Bus Angling Dharmo;36000000;pendapatan
+2026-07-31;keluar;Total solar Juli;Bus Angling Dharmo;10332000;solar
+2026-07-31;keluar;Total gaji kru Juli;Bus Angling Dharmo;5900000;gaji kru
+2026-07-31;keluar;Kabel dan amplas;Bus Angling Dharmo;350000;perawatan
+2026-07-31;keluar;Ganti oli;Bus Angling Dharmo;1350000;perawatan
+2026-07-31;keluar;Tambal ban;Bus Angling Dharmo;100000;perawatan
+2026-07-31;keluar;Tambal ban;Bus Angling Dharmo;190000;perawatan
+2026-07-31;keluar;B/P ban;Bus Angling Dharmo;50000;perawatan
+2026-07-31;keluar;Tukang las;Bus Angling Dharmo;250000;perawatan
+2026-07-31;keluar;Minyak rem;Bus Angling Dharmo;60000;perawatan
+2026-07-31;keluar;Mur baut;Bus Angling Dharmo;310000;perawatan
+2026-07-31;keluar;F/S;Bus Angling Dharmo;120000;perawatan
+2026-07-31;keluar;Wifi;Bus Angling Dharmo;100000;perawatan
+2026-07-31;keluar;Bongkar Kimpen;Bus Angling Dharmo;490000;perawatan
+2026-07-31;keluar;Wifi;Bus Angling Dharmo;100000;perawatan
+2026-07-31;masuk;Total Pendapatan Juli;Bus Bilal;28400000;pendapatan
+2026-07-31;keluar;Total solar Juli;Bus Bilal;8060000;solar
+2026-07-31;keluar;Total gaji kru Juli;Bus Bilal;4600000;gaji kru
+2026-07-31;keluar;Ganti Travego;Bus Bilal;3250000;perawatan
+2026-07-31;keluar;Prostet pijakan kaki;Bus Bilal;300000;perawatan
+2026-07-31;keluar;Baut roda;Bus Bilal;90000;perawatan
+2026-07-31;keluar;Semprot filter;Bus Bilal;200000;perawatan
+2026-07-31;keluar;Blower ac;Bus Bilal;125000;perawatan
+2026-07-31;keluar;F/S;Bus Bilal;150000;perawatan
+2026-07-31;keluar;Valv suspensi;Bus Bilal;1720000;perawatan
+2026-07-31;keluar;Perbaikan dinamo;Bus Bilal;85000;perawatan
+2026-07-31;keluar;Cakaran plendes;Bus Bilal;500000;perawatan
+2026-07-31;keluar;Air aki;Bus Bilal;50000;perawatan
+2026-07-31;keluar;Roda belakang dan tambal ban;Bus Bilal;595000;perawatan
+2026-07-31;keluar;Wifi;Bus Bilal;100000;perawatan
+2026-07-31;keluar;Dinamo;Bus Bilal;120000;perawatan
+2026-07-31;keluar;Servise bus bilal;Bus Bilal;2000000;perawatan
+2026-07-31;masuk;Total Pendapatan Juli;Bus Medium;37300000;pendapatan
+2026-07-31;keluar;Total solar Juli;Bus Medium;9330000;solar
+2026-07-31;keluar;Total gaji kru Juli;Bus Medium;8100000;gaji kru
+2026-07-31;keluar;Perbaikan dinamo;Bus Medium;1470000;perawatan
+2026-07-31;keluar;1 set onderdil;Bus Medium;435000;perawatan
+2026-07-31;keluar;Wifi;Bus Medium;100000;perawatan
+2026-07-31;keluar;2 pcs AKI;Bus Medium;1800000;perawatan
+2026-07-31;keluar;Listrik;-;150000;biaya umum
+2026-07-31;keluar;Kebersihan;-;250000;biaya umum
+2026-07-31;keluar;Santunan yatim;-;500000;non operasional
+2026-07-31;keluar;Kontrakan;-;2250000;biaya umum
+2026-07-31;keluar;Fee pengelolaan;-;5527000;biaya umum
+2026-07-31;keluar;TF BNI ;-;20000000;biaya umum
+2026-07-31;keluar;TF BNI ;-;9981000;biaya umum
+2026-08-31;masuk;Total Pendapatan Agustus;Bus Angling Dharmo;34950000;pendapatan
+2026-08-31;keluar;Total solar Agustus;Bus Angling Dharmo;8850000;solar
+2026-08-31;keluar;Total gaji kru Juli;Bus Angling Dharmo;6100000;gaji kru
+2026-08-31;keluar;Onderdil;Bus Angling Dharmo;2102000;perawatan
+2026-08-31;keluar;Wifi;Bus Angling Dharmo;100000;perawatan
+2026-08-31;keluar;KPS;Bus Angling Dharmo;3000000;perawatan
+2026-08-31;keluar;Spion;Bus Angling Dharmo;300000;perawatan
+2026-08-31;keluar;Ban belakang;Bus Angling Dharmo;1000000;perawatan
+2026-08-31;keluar;Perawatan selang cacing;Bus Angling Dharmo;550000;perawatan
+2026-08-31;masuk;Total Pendapatan Agustus;Bus Bilal;47050000;pendapatan
+2026-08-31;keluar;Total solar Agustus;Bus Bilal;15390000;solar
+2026-08-31;keluar;Total gaji kru Juli;Bus Bilal;7750000;gaji kru
+2026-08-31;keluar;Wifi;Bus Bilal;100000;perawatan
+2026-08-31;keluar;Oper bus;Bus Bilal;2500000;perawatan
+2026-08-31;keluar;Las pintu depan;Bus Bilal;500000;perawatan
+2026-08-31;keluar;Perbaikan baut suspensi;Bus Bilal;350000;perawatan
+2026-08-31;keluar;Pilok dan oper ban;Bus Bilal;230000;perawatan
+2026-08-31;keluar;Ganti kampas kopling;Bus Bilal;3400000;perawatan
+2026-08-31;keluar;Nyicil ban;Bus Bilal;3000000;perawatan
+2026-08-31;masuk;Total Pendapatan Agustus;Bus Medium;29800000;pendapatan
+2026-08-31;keluar;Total solar Agustus;Bus Medium;6855000;solar
+2026-08-31;keluar;Total gaji kru Juli;Bus Medium;6600000;gaji kru
+2026-08-31;keluar;2 pcs filber solar;Bus Medium;110000;perawatan
+2026-08-31;keluar;Wifi;Bus Medium;100000;perawatan
+2026-08-31;keluar;Kontrakan garasi;-;2250000;biaya umum
+2026-08-31;keluar;Pulsa listrik garasi;-;150000;biaya umum
+2026-08-31;keluar;Kebersihan sampah garasi;-;250000;biaya umum
+2026-08-31;keluar;Santunan yatim;-;500000;non operasional
+2026-08-31;keluar;Fee pengelolaan;-;6022000;biaya umum
+2026-08-31;keluar;TF BNI ;-;20000000;biaya umum
+2026-08-31;keluar;Perbaikan audio, running text, strobo all unit;-;1100000;biaya umum
+2026-08-31;keluar;Biaya pelunasan;-;3800000;biaya umum
+2026-08-31;keluar;TF Mas Agus Devza;-;530000;biaya umum
+2026-09-30;masuk;Total pendapatan September;Bus Bilal;42200000;pendapatan
+2026-09-30;keluar;Total solar September;Bus Bilal;12650000;solar
+2026-09-30;keluar;Total gaji kru September;Bus Bilal;7200000;gaji kru
+2026-09-30;keluar;Ban second 2pcs @750.000;Bus Bilal;1500000;perawatan
+2026-09-30;keluar;Ngangsur ban ;Bus Bilal;2000000;perawatan
+2026-09-30;keluar;Dandan trafeso, lampu di keindra Jepara;Bus Bilal;6100000;perawatan
+2026-09-30;keluar;Uang makan dan transport ke keindra Jepara;Bus Bilal;400000;perawatan
+2026-09-30;keluar;Wifi 3x;Bus Bilal;300000;perawatan
+2026-09-30;keluar;Ganti kipas power, pasang lampu, dan modul pesawat;Bus Bilal;690000;perawatan
+2026-09-30;keluar;Baut ban dan air accu;Bus Bilal;175000;perawatan
+2026-09-30;keluar;Gaut baut dindong dan karet stabil;Bus Bilal;465000;perawatan
+2026-09-30;keluar;Paslin;Bus Bilal;400000;perawatan
+2026-09-30;keluar;Wildop;Bus Bilal;750000;perawatan
+2026-09-30;keluar;B/P ban 3, impok 1, pelter 1;Bus Bilal;145000;perawatan
+2026-09-30;masuk;Total pendapatan September;Bus Angling Dharmo;38500000;pendapatan
+2026-09-30;keluar;Total solar September;Bus Angling Dharmo;11310000;solar
+2026-09-30;keluar;Total gaji kru September;Bus Angling Dharmo;6600000;gaji kru
+2026-09-30;keluar;Dandan per depan;Bus Angling Dharmo;3565000;perawatan
+2026-09-17;keluar;Las pengaman mesin;Bus Angling Dharmo;280000;perawatan
+2026-09-18;keluar;Filter oli dan filter solar;Bus Angling Dharmo;275000;perawatan
+2026-09-30;keluar;Beli ban second + UM 50.000;Bus Angling Dharmo;800000;perawatan
+2026-09-30;keluar;Peles roda;Bus Angling Dharmo;750000;perawatan
+2026-09-30;keluar;6 serabut, 2 kuas, 5 amplas, 1 no drop;Bus Angling Dharmo;127000;perawatan
+2026-09-30;keluar;Dandan inventer wahab;Bus Angling Dharmo;220000;perawatan
+2026-09-30;keluar;Baut roda dan stop kontak;Bus Angling Dharmo;150000;perawatan
+2026-09-30;keluar;Wifi 3x;Bus Angling Dharmo;100000;perawatan
+2026-09-30;masuk;Total pendapatan September;Bus Medium;30800000;pendapatan
+2026-09-30;keluar;Total solar September;Bus Medium;6550000;solar
+2026-09-30;keluar;Total gaji kru September;Bus Medium;7200000;gaji kru
+2026-09-30;keluar;Dandan per depan kanan kiri;Bus Medium;1710000;perawatan
+2026-09-30;keluar;Bongkar per dan nyambung;Bus Medium;220000;perawatan
+2026-09-30;keluar;Wifi 3x;Bus Medium;100000;perawatan
+2026-09-30;keluar;Beli rezin, aqua proof + uang makan;Bus Medium;300000;perawatan
+2026-09-30;keluar;Dandan per;Bus Medium;1000000;perawatan
+2026-09-30;keluar;Tukar tambah accu + air aki;Bus Medium;770000;perawatan
+2026-09-30;keluar;Kontrol ban + karet skok, wildop 500.000;Bus Medium;600000;perawatan
+2026-09-30;keluar;Ganti tape wereless, kipas, kabel RCA + jasa;Bus Medium;1035000;perawatan
+2026-09-30;keluar;Las bagasi;Bus Medium;35000;perawatan
+2026-09-30;keluar;Kontrakan garasi;-;2250000;biaya umum
+2026-09-30;keluar;Pulsa listrik garasi;-;150000;biaya umum
+2026-09-30;keluar;Kebersihan sampah garasi;-;250000;biaya umum
+2026-09-30;keluar;Santunan yatim;-;500000;non operasional
+2026-09-30;keluar;Fee pengelolaan;-;5999000;biaya umum
+2026-09-30;keluar;Kuitansi devza dan stampel devza;-;450000;biaya umum
+2026-10-31,masuk,Total pendapatan Oktober,Bus Bilal,52000000,pendapatan
+2026-10-31,keluar,Total solar Oktober,Bus Bilal,13500000,solar
+2026-10-31,keluar,Total gaji kru Oktober,Bus Bilal,7500000,gaji kru
+2026-10-12,keluar,Ganti oli dan filter solar,Bus Bilal,850000,perawatan
+2026-10-20,keluar,Cek rem dan baut roda,Bus Bilal,220000,perawatan
+2026-10-31,masuk,Total pendapatan Oktober,Bus Angling Dharmo,48500000,pendapatan
+2026-10-31,keluar,Total solar Oktober,Bus Angling Dharmo,12800000,solar
+2026-10-31,keluar,Total gaji kru Oktober,Bus Angling Dharmo,7500000,gaji kru
+2026-10-18,keluar,Tambal ban dan spooring,Bus Angling Dharmo,350000,perawatan
+2026-10-31,masuk,Total pendapatan Oktober,Bus Medium,31000000,pendapatan
+2026-10-31,keluar,Total solar Oktober,Bus Medium,8200000,solar
+2026-10-31,keluar,Total gaji kru Oktober,Bus Medium,5500000,gaji kru
+2026-10-24,keluar,Servis ringan dan cek aki,Bus Medium,450000,perawatan
