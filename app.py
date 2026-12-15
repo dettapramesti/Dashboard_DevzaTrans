@@ -230,7 +230,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 <div class="hero-banner">
     <div class="hero-badge">🚌 Proyek Akhir Dasar-Dasar Pemrograman • Akuntansi Manajerial Polines (AM-3D)</div>
     <h1 class="hero-title">Dashboard Profitabilitas Armada <span>Devza Trans</span></h1>
-    <div class="hero-tagline">Periode Maret–September 2026 • Big Bus (50 Kursi) & Medium Bus (33 Kursi)</div>
+    <div class="hero-tagline">Periode Maret–Oktober 2026 • Big Bus (50 Kursi) & Medium Bus (33 Kursi)</div>
     <p class="hero-desc">Analisis profitabilitas per unit bus, tipe bus, musim ramai/sepi, serta dampak biaya perawatan berbasis <b>data_transaksi.csv</b> dan <b>buku_kas.csv</b> (Jl. Prof. Soedarto No. 9, Sumurboto, Tembalang, Semarang).</p>
 </div>
 """, unsafe_allow_html=True)
@@ -291,7 +291,7 @@ with tab1:
         with c_f1:
             periode_mode = st.radio(
                 "📅 **Filter Periode:**",
-                ["Semua (Mar–Sep)", "Mar–Jun", "Jul–Sep", "Pilih Manual"],
+                ["Semua (Mar–Sep)", "Mar–Jun", "Jul–Oktober", "Pilih Manual"],
                 horizontal=True
             )
         with c_f2:
@@ -299,11 +299,11 @@ with tab1:
         with c_f3:
             musim_pilih = st.selectbox("🌤️ **Musim:**", ["Semua", "Ramai", "Sepi"])
 
-        if periode_mode == "Semua (Mar–Sep)":
+        if periode_mode == "Semua (Mar–Oktober)":
             bulan_aktif = bulan_tersedia
         elif periode_mode == "Mar–Jun":
             bulan_aktif = [b for b in bulan_tersedia if b <= "2026-06"]
-        elif periode_mode == "Jul–Sep":
+        elif periode_mode == "Jul–Oktober":
             bulan_aktif = [b for b in bulan_tersedia if b >= "2026-07"]
         else:
             bulan_aktif = st.multiselect("Pilih Bulan:", options=bulan_tersedia, default=bulan_tersedia)
@@ -452,7 +452,7 @@ with tab1:
 # TAB 2: JAWABAN MANAJERIAL, VALIDASI & SIMULASI
 # ==============================================================================
 with tab2:
-    st.subheader("🎯 Jawaban Pertanyaan Manajerial (Maret–September 2026)")
+    st.subheader("🎯 Jawaban Pertanyaan Manajerial (Maret–Oktober 2026)")
     st.markdown("""
     <div class="insight-box">
         <b>1. Bus paling efisien:</b> <b>Bus Bilal</b> mencatat laba kotor per trip tertinggi (<b>Rp2.467.278</b>) dan margin tertinggi (<b>56,1%</b>), diikuti Bus Angling Dharmo (Rp2.223.417; 56,0%) dan Bus Medium (Rp1.494.373; 54,5%).<br>
