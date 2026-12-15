@@ -11,12 +11,12 @@ st.set_page_config(
     initial_sidebar_state="collapsed"
 )
 
-# 2. Custom CSS Full Dark Mode Go Green
+# 2. Custom CSS Full Dark Mode Blue
 st.markdown("""
 <style>
 .stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
-    background-color: #07130e !important;
-    color: #ecfdf5 !important;
+    background-color: #07111f !important;
+    color: #eff6ff !important;
 }
 .block-container {
     padding-top: 1.5rem;
@@ -33,36 +33,36 @@ div[data-testid="stRadio"] label p,
 div[data-testid="stSelectbox"] label p,
 div[data-testid="stNumberInput"] label p,
 div[data-testid="stMultiSelect"] label p {
-    color: #ecfdf5 !important;
+    color: #eff6ff !important;
 }
 div[data-baseweb="select"] > div,
 div[data-baseweb="input"] > div {
-    background-color: #0d2118 !important;
-    color: #ecfdf5 !important;
-    border-color: #16a34a !important;
+    background-color: #0c1f38 !important;
+    color: #eff6ff !important;
+    border-color: #2563eb !important;
 }
 input {
-    color: #ecfdf5 !important;
+    color: #eff6ff !important;
 }
 button[kind="secondary"] {
-    background-color: #132e22 !important;
-    color: #a7f3d0 !important;
-    border-color: #16a34a !important;
+    background-color: #11294a !important;
+    color: #bfdbfe !important;
+    border-color: #2563eb !important;
 }
 .hero-banner {
-    background: linear-gradient(135deg, #042f24 0%, #065f46 55%, #0f5132 100%) !important;
+    background: linear-gradient(135deg, #0b1f3a 0%, #1d4ed8 55%, #0369a1 100%) !important;
     padding: 1.8rem 2.2rem;
     border-radius: 16px;
     margin-bottom: 1.25rem;
     box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
-    border: 1px solid #15803d;
-    border-bottom: 5px solid #84cc16;
+    border: 1px solid #1d4ed8;
+    border-bottom: 5px solid #38bdf8;
 }
 .hero-badge {
     display: inline-block;
-    background-color: rgba(16, 185, 129, 0.16);
-    border: 1px solid rgba(163, 230, 53, 0.5);
-    color: #bef264 !important;
+    background-color: rgba(56, 189, 248, 0.16);
+    border: 1px solid rgba(125, 211, 252, 0.55);
+    color: #e0f2fe !important;
     padding: 0.3rem 0.85rem;
     border-radius: 999px;
     font-size: 0.8rem;
@@ -77,26 +77,26 @@ button[kind="secondary"] {
     color: #ffffff !important;
 }
 .hero-title span {
-    color: #bef264 !important;
+    color: #7dd3fc !important;
 }
 .hero-tagline {
     font-size: 1rem;
     font-weight: 600;
-    color: #d9f99d !important;
+    color: #bae6fd !important;
     margin-top: 0.4rem;
     margin-bottom: 0.6rem;
 }
 .hero-desc {
     font-size: 0.92rem;
-    color: #d1fae5 !important;
+    color: #dbeafe !important;
     max-width: 960px;
     line-height: 1.6;
     margin: 0;
 }
 .stTabs [data-baseweb="tab-list"] {
     gap: 0.75rem;
-    background-color: #0d2118 !important;
-    border: 1px solid #14532d;
+    background-color: #0c1f38 !important;
+    border: 1px solid #1e3a8a;
     padding: 0.45rem;
     border-radius: 12px;
     margin-bottom: 1.25rem;
@@ -109,19 +109,19 @@ button[kind="secondary"] {
     background-color: transparent !important;
 }
 .stTabs [data-baseweb="tab"] p {
-    color: #86efac !important;
+    color: #93c5fd !important;
     font-weight: 700 !important;
 }
 .stTabs [aria-selected="true"] {
-    background-color: #16a34a !important;
+    background-color: #2563eb !important;
 }
 .stTabs [aria-selected="true"] p {
     color: #ffffff !important;
 }
 div[data-testid="stVerticalBlockBorderWrapper"] {
-    background-color: #0d2118 !important;
-    border: 1px solid #166534 !important;
-    border-left: 5px solid #22c55e !important;
+    background-color: #0c1f38 !important;
+    border: 1px solid #1d4ed8 !important;
+    border-left: 5px solid #3b82f6 !important;
     border-radius: 12px !important;
     padding: 0.75rem 1.1rem !important;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
@@ -134,9 +134,9 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     margin-bottom: 1.5rem;
 }
 .kpi-card {
-    background-color: #0d2118 !important;
-    border: 1px solid #14532d;
-    border-top: 4px solid #22c55e;
+    background-color: #0c1f38 !important;
+    border: 1px solid #1e3a8a;
+    border-top: 4px solid #3b82f6;
     border-radius: 12px;
     padding: 1.15rem 1.25rem;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
@@ -147,7 +147,7 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 .kpi-label {
     font-size: 0.8rem;
     font-weight: 700;
-    color: #86efac !important;
+    color: #93c5fd !important;
     text-transform: uppercase;
     letter-spacing: 0.4px;
     margin-bottom: 0.4rem;
@@ -163,9 +163,9 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
 .kpi-sub {
     font-size: 0.8rem;
     font-weight: 600;
-    color: #bef264 !important;
-    background-color: rgba(34, 197, 94, 0.14) !important;
-    border: 1px solid rgba(34, 197, 94, 0.3);
+    color: #bae6fd !important;
+    background-color: rgba(59, 130, 246, 0.16) !important;
+    border: 1px solid rgba(59, 130, 246, 0.35);
     padding: 0.3rem 0.65rem;
     border-radius: 6px;
     width: fit-content;
@@ -178,16 +178,16 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     margin-bottom: 1rem;
 }
 .sim-card {
-    background-color: #0d2118 !important;
-    border: 1px solid #14532d;
-    border-left: 4px solid #22c55e;
+    background-color: #0c1f38 !important;
+    border: 1px solid #1e3a8a;
+    border-left: 4px solid #3b82f6;
     border-radius: 10px;
     padding: 0.95rem 1.1rem;
 }
 .sim-label {
     font-size: 0.8rem;
     font-weight: 700;
-    color: #86efac !important;
+    color: #93c5fd !important;
     margin-bottom: 0.3rem;
 }
 .sim-value {
@@ -196,9 +196,9 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     color: #ffffff !important;
 }
 .insight-box {
-    background-color: #0d2118 !important;
-    border: 1px solid #14532d;
-    border-left: 5px solid #a3e635;
+    background-color: #0c1f38 !important;
+    border: 1px solid #1e3a8a;
+    border-left: 5px solid #38bdf8;
     border-radius: 12px;
     padding: 1.1rem 1.3rem;
     margin-bottom: 1rem;
@@ -207,23 +207,23 @@ div[data-testid="stVerticalBlockBorderWrapper"] {
     position: fixed;
     bottom: 16px;
     right: 20px;
-    background-color: rgba(13, 33, 24, 0.92);
-    color: #bef264 !important;
+    background-color: rgba(12, 31, 56, 0.92);
+    color: #bae6fd !important;
     padding: 7px 15px;
     border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 700;
-    border: 1px solid #22c55e;
+    border: 1px solid #3b82f6;
     z-index: 9999;
     pointer-events: none;
 }
 .footer-kelompok3 {
     margin-top: 1.5rem;
     padding-top: 1rem;
-    border-top: 1px solid #14532d;
+    border-top: 1px solid #1e3a8a;
     text-align: center;
     font-size: 0.85rem;
-    color: #86efac !important;
+    color: #93c5fd !important;
 }
 </style>
 
@@ -339,23 +339,23 @@ with tab1:
         unsafe_allow_html=True
     )
 
-    # Gaya Grafik Dark Emerald
-    bg_chart = "#0d2118"
-    hijau_emerald = "#10b981"
-    hijau_limau = "#a3e635"
-    hijau_toska = "#2dd4bf"
+    # Gaya Grafik Dark Blue
+    bg_chart = "#0c1f38"
+    biru_utama = "#3b82f6"
+    biru_muda = "#7dd3fc"
+    biru_toska = "#38bdf8"
     emas_cerah = "#fbbf24"
 
     def style_ax(ax, title, xlabel, ylabel):
         ax.set_facecolor(bg_chart)
         ax.set_title(title, pad=12, fontsize=10.5, fontweight="bold", color="#ffffff")
-        ax.set_xlabel(xlabel, color="#a7f3d0", fontsize=9)
-        ax.set_ylabel(ylabel, color="#a7f3d0", fontsize=9)
-        ax.tick_params(colors="#d1fae5", labelsize=8.5)
+        ax.set_xlabel(xlabel, color="#93c5fd", fontsize=9)
+        ax.set_ylabel(ylabel, color="#93c5fd", fontsize=9)
+        ax.tick_params(colors="#dbeafe", labelsize=8.5)
         ax.spines["top"].set_visible(False)
         ax.spines["right"].set_visible(False)
-        ax.spines["left"].set_color("#166534")
-        ax.spines["bottom"].set_color("#166534")
+        ax.spines["left"].set_color("#1d4ed8")
+        ax.spines["bottom"].set_color("#1d4ed8")
 
     # Grafik 1 & 2
     g1, g2 = st.columns(2, gap="medium")
@@ -371,14 +371,14 @@ with tab1:
         per_bus = per_bus.sort_values("laba_per_trip", ascending=True)
 
         fig1, ax1 = plt.subplots(figsize=(7, 4.2), facecolor=bg_chart)
-        bars = ax1.barh(per_bus["produk_layanan"], per_bus["laba_per_trip"] / 1e6, color=hijau_emerald, height=0.55)
+        bars = ax1.barh(per_bus["produk_layanan"], per_bus["laba_per_trip"] / 1e6, color=biru_utama, height=0.55)
         for bar, (_, row) in zip(bars, per_bus.iterrows()):
             w = bar.get_width()
             ax1.text(w + 0.05, bar.get_y() + bar.get_height()/2, f"Rp{w:.2f} jt ({row['margin_pct']:.1f}%)",
-                     va="center", fontsize=8.5, color="#ecfdf5", fontweight="bold")
+                     va="center", fontsize=8.5, color="#eff6ff", fontweight="bold")
         ax1.set_xlim(0, max((per_bus["laba_per_trip"].max() / 1e6) * 1.45, 1.0) if len(per_bus) else 1.0)
         style_ax(ax1, "1. Laba Kotor per Trip & Margin Tiap Bus", "Laba Kotor per Trip (Juta Rp)", "")
-        ax1.grid(axis="x", linestyle="--", alpha=0.25, color="#34d399")
+        ax1.grid(axis="x", linestyle="--", alpha=0.25, color="#60a5fa")
         fig1.tight_layout()
         st.pyplot(fig1, use_container_width=True)
 
@@ -393,17 +393,17 @@ with tab1:
         w_b = 0.35
         ax2_r = ax2.twinx()
 
-        b_trip = ax2.bar(x - w_b/2, per_tipe["laba_per_trip"] / 1e6, width=w_b, color=hijau_limau, label="Laba / Trip (Juta Rp)")
-        b_kursi = ax2_r.bar(x + w_b/2, per_tipe["laba_per_kursi"] / 1e3, width=w_b, color=hijau_toska, label="Laba / Kursi (Ribu Rp)")
+        b_trip = ax2.bar(x - w_b/2, per_tipe["laba_per_trip"] / 1e6, width=w_b, color=biru_muda, label="Laba / Trip (Juta Rp)")
+        b_kursi = ax2_r.bar(x + w_b/2, per_tipe["laba_per_kursi"] / 1e3, width=w_b, color=biru_toska, label="Laba / Kursi (Ribu Rp)")
 
         ax2.set_xticks(x)
         ax2.set_xticklabels(per_tipe.index)
         style_ax(ax2, "2. Laba per Trip & per Kursi: Big vs Medium Bus", "", "Laba / Trip (Juta Rp)")
-        ax2_r.set_ylabel("Laba / Kursi (Ribu Rp)", color="#99f6e4", fontsize=9)
-        ax2_r.tick_params(colors="#99f6e4", labelsize=8.5)
+        ax2_r.set_ylabel("Laba / Kursi (Ribu Rp)", color="#bae6fd", fontsize=9)
+        ax2_r.tick_params(colors="#bae6fd", labelsize=8.5)
         ax2_r.spines["top"].set_visible(False)
-        ax2_r.spines["right"].set_color("#166534")
-        ax2.grid(axis="y", linestyle="--", alpha=0.25, color="#34d399")
+        ax2_r.spines["right"].set_color("#1d4ed8")
+        ax2.grid(axis="y", linestyle="--", alpha=0.25, color="#60a5fa")
         fig2.tight_layout()
         st.pyplot(fig2, use_container_width=True)
 
@@ -414,17 +414,17 @@ with tab1:
         bul = df_filt.groupby("bulan").agg(pendapatan=("pendapatan", "sum"), laba_kotor=("laba_kotor", "sum")).reset_index()
         fig3, ax3 = plt.subplots(figsize=(7, 4.2), facecolor=bg_chart)
         ax3.plot(bul["bulan"], bul["pendapatan"] / 1e6, marker="o", linewidth=2.2, color=emas_cerah, label="Pendapatan")
-        ax3.plot(bul["bulan"], bul["laba_kotor"] / 1e6, marker="s", linewidth=2.2, color=hijau_limau, label="Laba Kotor")
+        ax3.plot(bul["bulan"], bul["laba_kotor"] / 1e6, marker="s", linewidth=2.2, color=biru_muda, label="Laba Kotor")
         # Pita musim ramai dari data transaksi
         ramai_bulan = set(tr[tr["musim"] == "Ramai"]["bulan"].unique())
         for i, b in enumerate(bul["bulan"]):
             if b in ramai_bulan:
-                ax3.axvspan(i - 0.35, i + 0.35, color="#10b981", alpha=0.12)
+                ax3.axvspan(i - 0.35, i + 0.35, color="#3b82f6", alpha=0.14)
         style_ax(ax3, "3. Pendapatan & Laba per Bulan (Pita = Ada Trip Ramai)", "Bulan", "Juta Rp")
         leg3 = ax3.legend(frameon=False, loc="upper left")
         for t in leg3.get_texts():
-            t.set_color("#ecfdf5")
-        ax3.grid(True, linestyle="--", alpha=0.25, color="#34d399")
+            t.set_color("#eff6ff")
+        ax3.grid(True, linestyle="--", alpha=0.25, color="#60a5fa")
         fig3.tight_layout()
         st.pyplot(fig3, use_container_width=True)
 
@@ -436,15 +436,15 @@ with tab1:
         fig4, ax4 = plt.subplots(figsize=(7, 4.2), facecolor=bg_chart)
         x4 = np.arange(len(df_rawat_cmp))
         w4 = 0.36
-        ax4.bar(x4 - w4/2, df_rawat_cmp["Laba Kotor"] / 1e6, width=w4, color=hijau_emerald, label="Sebelum Perawatan")
-        ax4.bar(x4 + w4/2, df_rawat_cmp["Setelah Perawatan"] / 1e6, width=w4, color=hijau_toska, label="Setelah Perawatan")
+        ax4.bar(x4 - w4/2, df_rawat_cmp["Laba Kotor"] / 1e6, width=w4, color=biru_utama, label="Sebelum Perawatan")
+        ax4.bar(x4 + w4/2, df_rawat_cmp["Setelah Perawatan"] / 1e6, width=w4, color=biru_toska, label="Setelah Perawatan")
         ax4.set_xticks(x4)
         ax4.set_xticklabels(df_rawat_cmp.index, rotation=10)
         style_ax(ax4, "4. Laba Kotor per Bus: Sebelum vs Sesudah Perawatan", "", "Juta Rp")
         leg4 = ax4.legend(frameon=False, loc="upper right")
         for t in leg4.get_texts():
-            t.set_color("#ecfdf5")
-        ax4.grid(axis="y", linestyle="--", alpha=0.25, color="#34d399")
+            t.set_color("#eff6ff")
+        ax4.grid(axis="y", linestyle="--", alpha=0.25, color="#60a5fa")
         fig4.tight_layout()
         st.pyplot(fig4, use_container_width=True)
 
@@ -501,6 +501,6 @@ with tab2:
 st.markdown("""
 <div class="watermark-floating">🚌 Kelompok 3 • AM-3D</div>
 <div class="footer-kelompok3">
-    Developed by <b style="color:#bef264;">Kelompok 3 (AM-3D Polines)</b> • Dashboard Profitabilitas Devza Trans
+    Developed by <b style="color:#7dd3fc;">Kelompok 3 (AM-3D Polines)</b> • Dashboard Profitabilitas Devza Trans
 </div>
 """, unsafe_allow_html=True)
