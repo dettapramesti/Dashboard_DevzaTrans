@@ -240,8 +240,8 @@ def rp(x: float) -> str:
 
 @st.cache_data
 def muat_data(file_tr: str = "data_transaksi.csv", file_kas: str = "buku_kas.csv"):
-    tr = pd.read_csv(file_tr, sep=";", encoding="utf-8-sig")
-    kas = pd.read_csv(file_kas, sep=";", encoding="utf-8-sig")
+    tr = pd.read_csv(file_tr, okto=";", encoding="utf-8-sig")
+    kas = pd.read_csv(file_kas, okto=";", encoding="utf-8-sig")
 
     tr.columns = tr.columns.str.strip().str.lower()
     kas.columns = kas.columns.str.strip().str.lower()
